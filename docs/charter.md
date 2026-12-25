@@ -111,6 +111,8 @@ Eligibility for Beta does not automatically initiate the transition. If Alpha co
 
 During Beta, increment the project version by 0.1 for each resolved, documented Beta milestone. Documentation corrections and routine maintenance do not increment the project version. Examination packages retain their independent versioning system.
 
+The repository-root [VERSION](../VERSION) file is the authoritative current project version. It contains only the stage and version on one plain-text line. Whenever the project advances, update VERSION, the README status and the decision log together. Use an explicit commit message identifying the newly attained version.
+
 ### Provisional Beta milestones
 
 The following milestones are ratified as a provisional plan. They remain open to documented revision in response to findings from Alpha and the normal progression of the project.
