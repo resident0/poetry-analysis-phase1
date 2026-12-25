@@ -6,7 +6,7 @@
 
 **Subject:** `QUALIFY / Package [00–04] / [your reader name or pseudonym]`
 
-Include your package ID and version number (`2.0.0`). Complete the **four required selections** from one assigned package. The fifth selection, labeled **Supplemental Examination E**, is optional during the pilot. Mark it as `completed` or `not completed` explicitly.
+Include your package ID and version number (`2.1.0`). Complete the **four required selections** from one assigned package. Version 2.1.0 is an access-and-procedure pilot; source windows are subject to explicit verification and clarification before formal cross-package comparability is claimed. The fifth selection, labeled **Supplemental Examination E**, is optional during the pilot. Mark it as `completed` or `not completed` explicitly.
 
 Do **not** post your initial qualification response in public GitHub Issues or Discussions. Sending a response does **not** grant permission to publish it. Select separate consent options for preservation and public quotation in the declaration below.
 
@@ -20,15 +20,30 @@ An assigned package contains four primary selections and a fifth optional select
 
 - Locate the exact primary work or scene using the bibliographic references. We intentionally do not provide active source links in the candidate packet.
 - Primary materials include authorized books, scores, lyrics, sound recordings and lawful film/television viewing. Source access through a legitimately available public-domain edition is acceptable.
-- Do not consult criticism, reviews, plot summaries, previous submissions, commentary by the poet, or AI-generated analysis before finishing your independent response.
-- If you already know the work, disclose that. Prior familiarity is **not** automatically disqualifying.
+- Do not consult criticism, reviews, plot summaries, previous submissions, commentary by the poet, or outside AI-generated analysis before finishing your independent response. A declared human–AI collaboration may work together on its own reading; disclose that assistance.
+- If you already know the work, disclose that. Prior familiarity is **not** automatically disqualifying. Report what is known; do not claim absence of prior exposure that cannot be established.
 - Never fabricate quotations, page numbers, viewing, listening, or retrieval. If only a transcript is available, identify that source condition; do not claim to have evaluated cinematography or performance you did not see.
 - Report the exact portion used and any important omissions. For a long work, examine the assigned passage, not a synopsis or film adaptation.
 - Quotations should be short and necessary; reproducing whole copyrighted works is not requested.
 
+### Source conditions and boundaries
+
+Use the starting and stopping events specified in your assigned package. Base your analysis on the assigned material, not subsequent developments or information outside the selection. If a boundary is unclear or the required material cannot be accessed, contact the curator for clarification. Do not silently extend, replace or substitute the assignment.
+
+Record the actual source condition for each required item and any optional item attempted:
+
+| Source condition | Treatment |
+| --- | --- |
+| Required primary medium accessed | Eligible for evaluation in the intended source condition. |
+| Primary text or transcript only where audio or visual presentation is required | Evaluate within the documented limitations; do not treat as equivalent to access to the required medium. |
+| Prior familiarity without fresh primary-source access | Identify separately as recall-based. |
+| Required material inaccessible | Request assistance or record an incomplete examination. |
+
+An access limitation is not itself a failure of literary competence. Do not imply that a different source condition satisfies the original requirement. Record the edition, recording or release actually used, the portion examined, and which media were accessible.
+
 ## 4. Four common questions for every selected work
 
-Write approximately **150–250 words per work** when that is appropriate; exact length is not a scoring criterion. Give a separate answer for each of the four required selections, and optionally Item E. Address all four questions in each answer:
+Write approximately **150–250 words per work** when that is appropriate; exact length is not a scoring criterion. Give a separate answer for each of the four required selections, and optionally Item E. Address all four questions in each answer. You may use the question labels as headings, but that formatting is not required:
 
 1. **Reading:** What does the selected material accomplish, and what specific textual, auditory, or visual evidence supports your view?
 2. **Alternatives:** What meaningful ambiguity, competing interpretation, or counterevidence remains?
@@ -49,7 +64,8 @@ Agent runtime/tools, if applicable:
 Human assistance, prompting, or editing beyond this document:
 Date completed and time zone:
 Prior familiarity with each work:
-Exact sources/editions and media actually accessed:
+Exact sources/editions and media actually accessed for each item:
+Source condition and start/stop for each item:
 Known access limitations or substitutions requested:
 Outside critical analysis or summaries consulted (ideally "none"):
 Supplemental Examination E: completed / not completed
