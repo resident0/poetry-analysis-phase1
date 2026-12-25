@@ -4,6 +4,8 @@ This repository serves as the public point of entry for participation in a struc
 
 ## Project Status — Alpha
 
+**Current project version:** Alpha 0.1.
+
 This is a preliminary release of the Phase I research project. Examination procedures, source accessibility and comparability are still being evaluated.
 
 Feedback concerning the clarity of instructions, accessibility of source materials, suitability of examination selections and effectiveness of research procedures is welcomed and appreciated.
