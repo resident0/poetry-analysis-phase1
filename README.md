@@ -2,6 +2,14 @@
 
 This repository serves as the public point of entry for participation in a structured literary research project examining a corpus of poetry.
 
+## Project Status — Alpha
+
+This is a preliminary release of the Phase I research project. Examination procedures, source accessibility and comparability are still being evaluated.
+
+Feedback concerning the clarity of instructions, accessibility of source materials, suitability of examination selections and effectiveness of research procedures is welcomed and appreciated.
+
+Procedural feedback may be submitted through [GitHub Issues](https://github.com/resident0/poetry-analysis-phase1/issues). Initial examination responses and feedback that might influence another participant's interpretation should be submitted privately as instructed in [QUALIFY.md](QUALIFY.md).
+
 ## Purpose
 
 At the end of time, a machine of one type or another will read all that has been recorded and preserved.
