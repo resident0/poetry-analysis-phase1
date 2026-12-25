@@ -94,3 +94,34 @@ Progression to Beta is not a declaration that Phase I is complete, that all five
 Beta shall build upon the tools, procedures, findings and limitations identified during Alpha to address the remaining methodological questions. It shall also allow time to establish the separate private research project with properly ratified manuscripts and fallback testing.
 
 Outstanding Alpha objectives shall remain explicitly identified and shall carry forward into Beta. No arbitrary sample size, approval threshold or numerical score is established by this charter; such decisions must be justified and documented when ratified.
+
+### Milestone-based project versioning
+
+The initial project release is Alpha 0.1. Increment the milestone number by one (for example, Alpha 0.1 to Alpha 0.2) when an Alpha objective is resolved and its resolution documented.
+
+| Project version | Meaning |
+| --- | --- |
+| Alpha 0.1 | Initial establishment of Phase I. |
+| Alpha 0.2 | First Alpha objective resolved. |
+| Alpha 0.3 | Second Alpha objective resolved. |
+| Alpha 0.4 | Third Alpha objective resolved; eligible for Beta. |
+| Beta 0.1 | Formal commencement of Beta following a ratified transition decision. |
+
+Eligibility for Beta does not automatically initiate the transition. If Alpha continues, additional resolved objectives increment its milestone number in the same manner.
+
+During Beta, increment the project version by 0.1 for each resolved, documented Beta milestone. Documentation corrections and routine maintenance do not increment the project version. Examination packages retain their independent versioning system.
+
+### Provisional Beta milestones
+
+The following milestones are ratified as a provisional plan. They remain open to documented revision in response to findings from Alpha and the normal progression of the project.
+
+| Milestone | Objective |
+| --- | --- |
+| Alpha carryover | Resolve each outstanding Alpha objective, counted individually. |
+| Private project establishment | Establish the restricted research repository and its governing procedures. |
+| Corpus ratification | Approve the manuscripts eligible for subsequent examination and document their provenance. |
+| Fallback testing | Establish and validate alternative examination procedures. |
+| Operational validation | Demonstrate that qualified and open-reader contributions can be processed, preserved and evaluated according to their respective research conditions. |
+| Phase II readiness | Establish and ratify the conditions for commencing controlled examination of the literary corpus. |
+
+Review these milestones at the commencement of Beta and as the project progresses. Record any changes, their rationale and the evidence for resolved milestones in the decision log.
