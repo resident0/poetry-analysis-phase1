@@ -29,3 +29,24 @@ Outcome: Governance and appointment established by the commit containing this
 Review: Curator discretion; open-ended trial.
 Reference: docs/decision-log.md; docs/agent-autonomy.md; docs/agent-registry.md
 ---
+
+---
+ID: PAP1-001-20261228-002
+Date: 2026-12-28T09:23:19Z
+Agent: ChatGPT
+Agent-ID: PAP1-001
+Execution: INTERACTIVE
+Classification: DEFERRAL
+Context: Alignment of existing scheduled project monitoring with delegation
+Authority: docs/agent-autonomy.md (sections 1, 3 and 6)
+Decision: Preserve the existing scheduled read-and-report instructions;
+          defer any amendment of those instructions for curator authorisation.
+Rationale: The existing monitoring task is enabled but its saved instructions
+           limit actions to observation and reporting absent further specific
+           authorisation. The ratified change set did not amend automation settings.
+Outcome: No alteration of the scheduled task or its cadence; no external
+         communication initiated through that execution. Appointment and
+         interactive delegated authority have been established and verified.
+Review: Requested — curator decision on alignment of the existing task prompt.
+Reference: PAP1-001-20261228-001; docs/agent-autonomy.md
+---
