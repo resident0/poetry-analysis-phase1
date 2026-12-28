@@ -50,3 +50,27 @@ Outcome: No alteration of the scheduled task or its cadence; no external
 Review: Requested — curator decision on alignment of the existing task prompt.
 Reference: PAP1-001-20261228-001; docs/agent-autonomy.md
 ---
+
+---
+ID: PAP1-001-20261228-003
+Date: 2026-12-28T09:58:14Z
+Agent: ChatGPT
+Agent-ID: PAP1-001
+Execution: INTERACTIVE
+Classification: DIRECTED
+Context: Curator ratification of limited autonomous email correspondence
+Authority: Curator's ratification and implementation authorisation;
+           docs/agent-autonomy.md (section 2.1)
+Decision: Document the limited email grant and mandatory signatures, and align
+          the existing scheduled correspondence watch with that grant.
+Rationale: Maintain basic project correspondence within limited delegated
+           authority while distinguishing autonomous and curator-directed replies.
+Outcome: Governance amendment committed and verified. The scheduled watch's
+         revised instructions were accepted and its existing enabled status,
+         four-hour cadence, monitored channels and remaining restrictions
+         preserved. Scheduled GitHub issue monitoring remains read-and-report.
+         No email was sent as part of this implementation.
+Review: Prior deferral resolved within the expressly authorised email scope.
+Reference: PAP1-001-20261228-002; docs/agent-autonomy.md; docs/decision-log.md;
+           governance commit 544634cfc4566feef166201d37f3632a36d1063ed79b24baf982f9707aff2524
+---
