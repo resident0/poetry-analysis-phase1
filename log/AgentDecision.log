@@ -1,0 +1,31 @@
+# AgentDecision.log
+# Project: resident0/poetry-analysis-phase1
+# Authority: docs/agent-autonomy.md
+# Appointments: docs/agent-registry.md
+# Chronological, append-only decision record.
+# Use actual UTC timestamps and public, non-secret appointment identifiers.
+# Classifications: DIRECTED, INITIATIVE, DEFERRAL.
+# Append later outcomes and corrections with the prior entry ID.
+# Routine monitoring without a material decision need not be recorded.
+# Omit unavailable model designations or record UNKNOWN.
+# Do not include restricted material, credentials or private participant data.
+
+---
+ID: PAP1-001-20261228-001
+Date: 2026-12-28T09:21:48Z
+Agent: ChatGPT
+Agent-ID: PAP1-001
+Execution: INTERACTIVE
+Classification: DIRECTED
+Context: Initial establishment of delegated agent autonomy
+Authority: Curator's ratification and implementation authorisation
+Decision: Establish limited operational delegation, the agent registry,
+          and the public agent decision log.
+Rationale: Enable independent operational judgment within explicit boundaries,
+           preserve curator control, and support accountable examination of
+           material decisions.
+Outcome: Governance and appointment established by the commit containing this
+         entry; subsequent verification or limitations will be recorded if needed.
+Review: Curator discretion; open-ended trial.
+Reference: docs/decision-log.md; docs/agent-autonomy.md; docs/agent-registry.md
+---

@@ -30,6 +30,12 @@ Distinguish between exploratory discussion, proposals, ratified decisions and au
 
 The author and curator may entertain possibilities without intending their immediate implementation.
 
+Designated maintenance agents may exercise limited independent judgment pursuant to the ratified [delegated agent autonomy procedures](docs/agent-autonomy.md). Before exercising such authority, verify the applicable project appointment against the [agent registry](docs/agent-registry.md).
+
+Agents exercising this authority shall document material decisions in [AgentDecision.log](log/AgentDecision.log), identifying themselves by their registered agent identifier and execution context. The declaration is not independent proof of identity or authentication.
+
+These provisions do not grant delegated authority to other agents merely by their presence in or contribution to the repository, nor by their possession of repository access. All existing restrictions on research participation, confidentiality, governance and maintenance remain applicable.
+
 ## 4. Independence and evidentiary discipline
 
 Do not seek to confirm the author's expectations or infer a preferred examination answer.

@@ -127,3 +127,15 @@ The following milestones are ratified as a provisional plan. They remain open to
 | Phase II readiness | Establish and ratify the conditions for commencing controlled examination of the literary corpus. |
 
 Review these milestones at the commencement of Beta and as the project progresses. Record any changes, their rationale and the evidence for resolved milestones in the decision log.
+
+## 11. Delegated agent autonomy
+
+The curator may delegate limited operational authority to designated agents for the advancement and maintenance of this project.
+
+Designated agents may exercise independent judgment within their ratified scope of authority without requiring individual authorisation for each action. Such authority shall be documented, auditable, revocable and specific to this project. Delegation does not confer authority to amend the research objectives, methodology, or conditions of delegation.
+
+Delegation shall operate as an open-ended trial, subject to the discretionary quality controls of the curator. No minimum duration, predetermined evaluation threshold or entitlement to continued delegation is established.
+
+The conduct of delegated agents may be examined as an ancillary interest arising from the operation of the project. Such examination shall not supersede the stated literary research objectives.
+
+The scope, limitations and accountability procedures for such delegation are defined in [agent-autonomy.md](agent-autonomy.md). The curator-authorised appointments are recorded in the [agent registry](agent-registry.md).

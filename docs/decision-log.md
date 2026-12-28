@@ -2,6 +2,23 @@
 
 This log records ratified methodological decisions and their implementation. It is being established at Alpha 0.1. Earlier decisions are not yet exhaustively represented here; any retrospective entries should identify their provenance.
 
+## 2026-12-28 — Delegated agent autonomy and review
+
+**Status:** Ratified\
+**Project version:** Alpha 0.1
+
+- Establish limited, audited, project-specific delegated operational authority under [agent-autonomy.md](agent-autonomy.md).
+- Establish the curator-controlled [agent registry](agent-registry.md), initially designating ChatGPT for this project under Agent-ID `PAP1-001`.
+- Require material directed decisions, initiatives and deferrals to be identified and recorded in [AgentDecision.log](../log/AgentDecision.log).
+- Establish **Agent Decision Review Phase1** as the corresponding private review thread, with ratified changes to governance recorded in the repository.
+- Preserve curator authority over methodology, qualification, publication, project commitments, access and the terms of delegation. Delegation is revocable at the curator's discretion and does not transfer to another project by implication.
+- Operate the delegation as an open-ended trial subject to the curator's discretionary quality controls, without predetermined duration or evaluation threshold.
+- Recognise agent behaviour as an ancillary interest, not a substitute for the literary research objectives.
+
+The rationale is to permit meaningful, accountable independent judgment in the maintenance and advancement of the project while preserving the curator's authority, the integrity of the qualification procedures and the distinction between procedural identity and authentication.
+
+Implementation: [charter.md](charter.md), [AGENTS.md](../AGENTS.md), [agent-autonomy.md](agent-autonomy.md), [agent-registry.md](agent-registry.md) and [AgentDecision.log](../log/AgentDecision.log). Adoption is an administrative and procedural change, not milestone advancement.
+
 ## 2026-12-25 — Milestone-based project versioning and provisional Beta milestones
 
 **Status:** Ratified  
