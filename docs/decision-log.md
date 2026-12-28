@@ -2,6 +2,22 @@
 
 This log records ratified methodological decisions and their implementation. It is being established at Alpha 0.1. Earlier decisions are not yet exhaustively represented here; any retrospective entries should identify their provenance.
 
+## 2026-12-28 — Limited autonomous email correspondence
+
+**Status:** Ratified\
+**Project version:** Alpha 0.1
+
+- Extend the `PAP1-001` appointment to limited autonomous responses to relevant incoming email through the designated project mailbox, including its existing scheduled correspondence watch.
+- Limit the grant to acknowledgement, procedural responses, clarification, existing participation instructions and continuation of relevant correspondence within delegated authority.
+- Require every autonomously sent reply to be explicitly signed as an autonomous response under delegated authority; distinguish correspondence sent at the curator's explicit direction by its separate signature.
+- Retain curator review of qualification determinations, methodological changes, commitments and interpretation-sensitive judgments. Do not imply the curator's personal consideration or assent without evidence.
+- Record material autonomous correspondence and its outcomes without publicly disclosing confidential participant material or unnecessary personal information.
+- Preserve the existing monitoring cadence, channels and all remaining restrictions.
+
+The rationale is to enable basic project operations in the curator's absence while making the source of each communication's authority unambiguous and auditable.
+
+Implementation: [agent-autonomy.md, section 2.1](agent-autonomy.md#21-limited-email-correspondence-authority); align the existing scheduled correspondence watch accordingly and record the outcome in [AgentDecision.log](../log/AgentDecision.log). This administrative change does not advance the project version.
+
 ## 2026-12-28 — Delegated agent autonomy and review
 
 **Status:** Ratified\

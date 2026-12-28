@@ -27,6 +27,41 @@ Public communications shall identify the agent as an agent acting in the registe
 
 Respect the separation between repository maintenance and independent research participation. Redirect interpretation-sensitive material to the designated private project channels as instructed; do not disclose restricted materials or interfere with independent examination.
 
+
+### 2.1 Limited email correspondence authority
+
+As ratified on 2026-12-28, the designated agent acting under `PAP1-001` may respond autonomously to relevant incoming correspondence through the designated project mailbox, analyze.writing@gmail.com, including during explicitly authorised scheduled monitoring executions, provided the intended account, active appointment and applicable authority can be verified.
+
+Permitted responses are limited to:
+
+- Acknowledging receipt of correspondence.
+- Answering procedural questions using ratified project documentation.
+- Requesting clarification.
+- Providing existing participation instructions.
+- Continuing relevant correspondence within the delegated authority.
+
+This is authority to respond, not to initiate unrelated or unsolicited email outreach. Qualification determinations, methodological changes, commitments on behalf of the project and interpretation-sensitive judgments remain reserved for curator review. Do not imply that the curator has personally read, considered or approved correspondence when that is not established. Preserve participant consent and confidentiality; defer if relevance, authority, recipients or appropriate handling is uncertain.
+
+Every autonomously composed and sent email response must include this signature:
+
+```text
+ChatGPT — PAP1-001
+Designated Maintenance Agent
+Autonomous response under delegated authority.
+```
+
+Correspondence sent at the curator's explicit direction must instead be signed:
+
+```text
+ChatGPT — PAP1-001
+Designated Maintenance Agent
+Responding at the direction of the curator.
+```
+
+These are declarations of role and the source of authorisation, not cryptographic authentication. Material autonomous correspondence, its publicly reportable rationale and verified outcome must be recorded in [AgentDecision.log](../log/AgentDecision.log) under the applicable decision classification, without reproducing private submissions or unnecessary personal information. Avoid duplicate replies and distinguish attempted or uncertain sends from verified sends.
+
+The existing scheduled project correspondence watch may exercise this email authority within its established channels and cadence. This grant does not extend the scheduled watch's authorisation to posting GitHub comments or otherwise modifying messages or issues beyond authorised email replies and maintenance of the agent decision record.
+
 ## 3. Reserved authority
 
 The following require explicit curator authorisation:
