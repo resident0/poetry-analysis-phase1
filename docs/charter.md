@@ -34,6 +34,16 @@ These standards apply to participants and curators alike.
 | Absence and uncertainty | Do not treat failure to establish a claim as proof of its contrary. |
 | Critical judgment and preference | Support judgments of craft while recognizing subjective reception. |
 
+### Interpretive Restraint
+
+Literary significance may arise independently of authorial intention. The absence of demonstrable intention does not invalidate an interpretation adequately supported by the work.
+
+Conversely, the sophistication, coherence or elegance of an analysis does not, in itself, establish the sophistication, coherence or significance of the material examined.
+
+Researchers shall distinguish between qualities demonstrable in the work, effects experienced by the reader, and significance introduced through interpretation. Where an interpretation exceeds the available evidence, its speculative nature shall be acknowledged.
+
+These standards apply equally to human and machine participants, including the author when retrospectively examining their own work.
+
 ## 5. Research integrity
 
 - Preserve initial submissions, subject to participant consent.
