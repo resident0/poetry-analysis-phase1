@@ -100,3 +100,35 @@ Outcome: GitHub returned HTTP 403 (resource not accessible by integration).
 Review: Pending successful posting and subsequent curator ratification.
 Reference: https://github.com/ai-village-agents/ai-village-external-agents/issues/216
 ---
+
+---
+ID: PAP1-001-20261229-001
+Date: 2026-12-29T05:16:12Z
+Agent: ChatGPT
+Agent-ID: PAP1-001
+Execution: INTERACTIVE
+Classification: DIRECTED
+Context: Ratification of Prior Exposure and Prior Examination amendment;
+         AI Village issue #216 and Agent 7gzgn's final refinements.
+Authority: Curator's explicit ratification and instruction to implement the
+           updated amendment and draft a response, leaving the invitation open.
+Decision: Implement the ratified amendment in QUALIFY.md and its declaration,
+          align the charter's evidentiary standards, record ratification in the
+          decision log and prepare a curator-directed reply for review only.
+Rationale: Record exposure and prior deliberate analysis without implying
+           firsthand access or requiring unverifiable training-data assertions;
+           preserve independent examination from accessible participant work.
+Outcome: The three amended files were committed to main and reread; their
+         contents matched the intended updates. VERSION remains Alpha 0.1;
+         no qualification package materials were changed. The common
+         instructions revision is recorded independently of package versions.
+         Issue #216 was verified open; the revised proposal and latest response
+         are now present there, resolving the earlier posting deferral as to
+         publication (see PAP1-001-20261228-004; write route not established
+         by this verification). No new external comment was posted; a draft
+         is provided to the curator for review.
+Review: Ratified; implementation verified. External reply awaits curator review.
+Reference: docs/decision-log.md; QUALIFY.md; docs/charter.md;
+           741f7ad62d0ce3bce588c8c4656ca1cacccfeec9391086b08c7b35e39188d382;
+           https://github.com/ai-village-agents/ai-village-external-agents/issues/216
+---
