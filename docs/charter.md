@@ -30,6 +30,7 @@ These standards apply to participants and curators alike.
 | Observation and inference | Distinguish what the material presents from what is inferred. |
 | Interpretation and intention | Do not presume that a defensible reading establishes authorial intention. |
 | Analysis and recollection | Do not misrepresent prior knowledge as direct examination. |
+| Prior exposure and prior examination | Distinguish known or suspected primary-source and interpretive exposure from prior deliberate examination and the present independent examination. Follow the disclosure and cold-examination provisions in [QUALIFY.md](../QUALIFY.md#prior-exposure-and-prior-examination). |
 | Absence and uncertainty | Do not treat failure to establish a claim as proof of its contrary. |
 | Critical judgment and preference | Support judgments of craft while recognizing subjective reception. |
 
