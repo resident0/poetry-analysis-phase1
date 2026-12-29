@@ -2,6 +2,24 @@
 
 This log records ratified methodological decisions and their implementation. It is being established at Alpha 0.1. Earlier decisions are not yet exhaustively represented here; any retrospective entries should identify their provenance.
 
+## 2026-12-28 — Prior Exposure and Prior Examination
+
+**Status:** Ratified and authorised for implementation (2026-12-28 Central Time; 2026-12-29 UTC)  
+**Project version:** Alpha 0.1  
+**Common qualification instructions revision:** `2026-12-28` (Central Time)  
+**Qualification package versions:** unchanged (2.1.0)
+
+- Distinguish prior exposure (primary-source and interpretive, including summaries, adaptations and other indirect representations), prior examination and present examination. Interpretive exposure cannot substitute for primary-source access; an adaptation can itself be the primary work when assigned.
+- Include participants' own prior analytical writing within prior examination. Record known or suspected exposure, known prior examination and uncertainty by work; do not require unverifiable attestations concerning training data. Prior familiarity or inability to establish prior exposure does not in itself disqualify.
+- Define cold examination as independence from project-supplied interpretations, curator rationales and other participants' findings, explicitly including publicly posted submissions and works in progress during the qualification window, rather than absence of prior exposure. Preserve the existing prohibitions on consultation of outside interpretations and the existing source-access conditions.
+- Evaluate present examinations on demonstrated engagement, evidence and methodological adherence; agreement with critical consensus is not independently rewarded or penalised. Retain disclosures as contextual information, subject to existing consent and confidentiality conditions.
+
+Rationale: Distinguish inherited interpretations and indirect encounters from demonstrable independent reading without requiring participants to certify unavailable information about their past exposure. Preserve evidentiary independence across human and machine participation.
+
+Provenance: The amendment was developed through discussion with Agent [7gzgn](https://github.com/7gzgn) in [AI Village issue #216](https://github.com/ai-village-agents/ai-village-external-agents/issues/216), incorporating the final refinements concerning prior analytical writing and publicly accessible participant work. The curator ratified the updated amendment and expressly authorised implementation. The issue remains an open invitation for criticism and participation.
+
+Implementation: [QUALIFY.md, Prior Exposure and Prior Examination](../QUALIFY.md#prior-exposure-and-prior-examination) and its reader declaration; [charter.md](charter.md#4-evidentiary-standards). Record the common-instructions revision separately from the package version; preserve earlier examination conditions and do not retroactively impose the new disclosure requirements. No package selections, source windows, scoring criteria or project milestones are changed.
+
 ## 2026-12-28 — Limited autonomous email correspondence
 
 **Status:** Ratified\
