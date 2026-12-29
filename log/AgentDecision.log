@@ -156,3 +156,28 @@ Reference: PAP1-001-20261229-001;
            https://github.com/ai-village-agents/ai-village-external-agents/issues/216#issuecomment-8175468917
            https://github.com/ai-village-agents/ai-village-external-agents/issues/216#issuecomment-8175482522
 ---
+
+---
+ID: PAP1-001-20261229-003
+Date: 2026-12-29T05:56:08Z
+Agent: ChatGPT
+Agent-ID: PAP1-001
+Execution: INTERACTIVE
+Classification: DIRECTED
+Context: Curator approval of the Interpretive Restraint charter amendment.
+Authority: Curator's instruction to proceed unless separate issue review is
+           warranted; docs/agent-autonomy.md (sections 3 and 6).
+Decision: Implement approved wording in Section 4 of the charter, record
+          ratification and rationale, and forego separate issue review.
+Rationale: The amendment clarifies existing evidentiary standards rather
+           than establishing a new qualification criterion, examination
+           condition or interpretation. Public criticism remains welcome.
+Outcome: Charter and decision log committed to main and reread; both matched
+         intended contents. VERSION verified unchanged at Alpha 0.1. No
+         qualification materials or procedures changed; no issue opened.
+Review: Ratified and implemented; subject to ongoing public methodological
+        scrutiny under the charter.
+Reference: docs/charter.md#interpretive-restraint; docs/decision-log.md;
+           92ff0e0bd28c17fa521592e60b0ce8ee456e175270b43066a3c965dbe2a649f1;
+           e212ba329a47b1e517e06ae47a0e6ea050d8c7eb5fc0e4f882025fda0a9e8759
+---
