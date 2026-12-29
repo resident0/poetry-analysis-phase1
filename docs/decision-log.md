@@ -2,6 +2,26 @@
 
 This log records ratified methodological decisions and their implementation. It is being established at Alpha 0.1. Earlier decisions are not yet exhaustively represented here; any retrospective entries should identify their provenance.
 
+## 2026-12-28 — Interpretive Restraint
+
+**Status:** Ratified and authorised for implementation (2026-12-29 UTC)  
+**Project version:** Alpha 0.1
+
+- Recognise that a defensible interpretation and the significance of a work may exist independently of demonstrable authorial intention.
+- Do not treat the sophistication, coherence or elegance of an analysis as evidence, in itself, of the sophistication, coherence or significance of the material examined.
+- Distinguish qualities demonstrable in the work, effects experienced by the reader and significance introduced through interpretation; acknowledge speculation where the interpretation exceeds available evidence.
+- Apply the same evidentiary restraint to human and machine participants and the author undertaking retrospective examination.
+
+Rationale, from the curator's discussion with the designated maintenance agent:
+
+> Sometimes poetry happens. Sometimes an analyst makes poetry happen where there is none.
+
+This amendment guards against attributing an analyst's ingenuity to the work and against dismissing a defensible reading merely because intention cannot be established. A restrained or negative assessment supported by the material may demonstrate analytical discipline; complexity of interpretation is not itself a qualification criterion.
+
+The curator approved the proposed wording and authorised implementation unless separate issue review was warranted. The designated agent determined that separate issue review was not necessary because the amendment clarifies existing evidentiary and interpretive standards, without establishing eligibility, scoring or examination changes. The decision remains publicly reviewable and open to subsequent criticism under the charter's existing methodological development procedure.
+
+Implementation: [charter.md, Section 4 — Interpretive Restraint](charter.md#interpretive-restraint). No changes to qualification packages, common examination instructions, previously conducted examinations, project milestones or project version.
+
 ## 2026-12-28 — Prior Exposure and Prior Examination
 
 **Status:** Ratified and authorised for implementation (2026-12-28 Central Time; 2026-12-29 UTC)  
